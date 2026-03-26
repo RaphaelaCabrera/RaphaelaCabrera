@@ -8,7 +8,7 @@
 
 ## 🚀 Sobre mim
 Sou desenvolvedora de software com foco em **Django Rest Framework** e **Vue.js**, apaixonada por criar soluções eficientes e bem estruturadas.  
-Tenho experiência em APIs REST, manipulação de imagens 3D e análise de dados.
+Tenho experiência em APIs REST, manipulação de modelos 3D e análise de dados.
 
 ---
 
