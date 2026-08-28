@@ -33,15 +33,15 @@ Software Developer with a degree in Computer Engineering from UFMS, experienced 
 -->
 
 ---
-<!--
-## 📌 Projetos em destaque
+
+## 📌 Projetos
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [What I Watch] (https://github.com/RaphaelaCabrera/what-i-watched) | Sistema para gerenciamento de filmes e séries/ Sytem for movies and tv shows management | Django, DRF, MySQL, React
-| [Pet-Shop-Management]([https://github.com/raphaelacabrera/api-clinica-django](https://github.com/RaphaelaCabrera/Pet-Shop-Management)) |  | Django, DRF, MySQL, React 
+| [What I Watch](https://github.com/RaphaelaCabrera/what-i-watched) | Sistema para gerenciamento de filmes e séries/ System for movies and tv shows management | Django, DRF, MySQL, React
+<!--| [Pet-Shop-Management]([https://github.com/raphaelacabrera/api-clinica-django](https://github.com/RaphaelaCabrera/Pet-Shop-Management)) |  | Django, DRF, MySQL, React -->
 ---
--->
+
 ## 📫 Como me encontrar/ How to find me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/raphaelacabrera)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raohaeladbc@hotmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphaeladbc@hotmail.com)
 
