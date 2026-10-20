@@ -36,9 +36,9 @@ Software Developer with a degree in Computer Engineering from UFMS, experienced 
 
 ## 📌 Projetos
 | Projeto | Descrição | Tecnologias |
-|---------|-----------|-------------|https://github.com/RaphaelaCabrera/library-management
+|---------|-----------|-------------|
 | [What I Watch](https://github.com/RaphaelaCabrera/what-i-watched) | Sistema para gerenciamento de filmes e séries/ System for movies and tv shows management | Django, DRF, MySQL, React
-| [Library Management]([library-management](https://github.com/RaphaelaCabrera/library-management)) | Sistema para gerenciamento de uma biblioteca online | Django, DRF, MySQL, React
+<!--| [Library Management](https://github.com/RaphaelaCabrera/library-management) | Sistema para gerenciamento de uma biblioteca online | Django, DRF, MySQL, React-->
 <!--| [Pet-Shop-Management]([https://github.com/raphaelacabrera/api-clinica-django](https://github.com/RaphaelaCabrera/Pet-Shop-Management)) |  | Django, DRF, MySQL, React -->
 ---
 
